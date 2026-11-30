@@ -92,7 +92,7 @@
           "id": "a_mw9omhvtzorq5n",
           "name": "Jméno projektu",
           "type": "composed",
-          "template": "((oblast)) ((projekt))"
+          "template": "((stav)): ((oblast)) ((projekt))"
         }
       ],
       "nazevZe": "a_mw9omhvtzorq5n"
