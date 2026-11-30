@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "projectName": "",
+  "projectDescription": "",
+  "ghPath": "egdilna/uilab/uilab.dkmdata",
+  "settings": {
+    "tabs": [
+      {
+        "id": "z_mx2xvz9m8elqej",
+        "kind": "inbox",
+        "name": "",
+        "icon": "",
+        "showCount": true,
+        "hideEmpty": false
+      },
+      {
+        "id": "z_mx2xvz9me1ok1i",
+        "kind": "all",
+        "name": "",
+        "icon": "",
+        "showCount": true,
+        "hideEmpty": false
+      },
+      {
+        "id": "z_mx2xvz9mez312t",
+        "kind": "archive",
+        "name": "",
+        "icon": "",
+        "showCount": true,
+        "hideEmpty": true
+      }
+    ],
+    "modules": []
+  },
+  "entityTypes": [],
+  "aspects": [],
+  "relationTypes": [],
+  "selectLists": [],
+  "tagSets": [],
+  "savedViews": [],
+  "jsonExports": [],
+  "entities": []
+}
