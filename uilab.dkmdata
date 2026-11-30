@@ -448,7 +448,9 @@
     {
       "id": "ts_mx2zrt76shwpwv",
       "name": "Prompt skupiny",
-      "tags": []
+      "tags": [
+        "Produktivita"
+      ]
     }
   ],
   "savedViews": [],
