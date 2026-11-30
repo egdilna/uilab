@@ -336,7 +336,7 @@
         {
           "id": "a_muprn45cz0uh27",
           "name": "Skupiny promptu",
-          "type": "textarea",
+          "type": "tags",
           "hideEmpty": true
         }
       ]
