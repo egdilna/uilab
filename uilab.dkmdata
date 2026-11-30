@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "projectName": "",
+  "projectName": "UILAB",
   "projectDescription": "",
   "ghPath": "egdilna/uilab/uilab.dkmdata",
   "settings": {
@@ -32,11 +32,409 @@
     ],
     "modules": []
   },
-  "entityTypes": [],
-  "aspects": [],
-  "relationTypes": [],
-  "selectLists": [],
-  "tagSets": [],
+  "entityTypes": [
+    {
+      "id": "t_mw9no37nl6cm7b",
+      "name": "Projekt",
+      "icon": "",
+      "attributes": [
+        {
+          "id": "a_mw9nog7z1yyoxx",
+          "name": "Projekt",
+          "type": "text"
+        },
+        {
+          "id": "a_mw9noj97oho06v",
+          "name": "Stav",
+          "type": "select",
+          "listId": "l_muodaufikizrrs"
+        },
+        {
+          "id": "a_mw9noljcfno7p0",
+          "name": "Oblast",
+          "type": "tags",
+          "tagSetId": "ts_mups4erejqgsfd"
+        },
+        {
+          "id": "a_mw9nonjpglwr4o",
+          "name": "Termín zahájení",
+          "type": "date"
+        },
+        {
+          "id": "a_mw9noplc1wgdnq",
+          "name": "Očekávané dokončení",
+          "type": "date"
+        },
+        {
+          "id": "a_mw9ntkw8tzktpt",
+          "name": "Řídí",
+          "type": "tags",
+          "tagSetId": "ts_mu5t12gqp3tsfl"
+        },
+        {
+          "id": "a_mw9ntnmqravfvt",
+          "name": "Členové projektu",
+          "type": "tags",
+          "tagSetId": "ts_mu5t12gqp3tsfl"
+        },
+        {
+          "id": "a_mw9nvl2ai443hu",
+          "name": "Důležité v projektu",
+          "type": "relation",
+          "multi": true
+        },
+        {
+          "id": "a_mw9nwqszoxnmss",
+          "name": "Popis a další informace",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "id": "t_mw9ms9ctb8mc77",
+      "name": "Úkol",
+      "icon": "",
+      "attributes": [
+        {
+          "id": "a_mw9msjrv0o4z24",
+          "name": "Úkol",
+          "type": "text"
+        },
+        {
+          "id": "a_mw9mtc3n1ry8ao",
+          "name": "Č",
+          "type": "number",
+          "required": true,
+          "hidden": true,
+          "hideEmpty": true
+        },
+        {
+          "id": "a_mw9mteg9fbrtj1",
+          "name": "Prefix",
+          "type": "select",
+          "listId": "l_mw9mv7ce0hfnmb",
+          "required": true,
+          "hidden": true
+        },
+        {
+          "id": "a_mw9mtgjradbx8n",
+          "name": "Číslo",
+          "type": "composed",
+          "template": "((prefix))((č))",
+          "copyable": true
+        },
+        {
+          "id": "a_mw9mtkb6t64kn1",
+          "name": "Druh",
+          "type": "tags",
+          "tagSetId": "ts_muodaufj8acu82"
+        },
+        {
+          "id": "a_mw9mtm3r3y4yfo",
+          "name": "Zadání",
+          "type": "textarea",
+          "copyable": true,
+          "hideEmpty": true
+        },
+        {
+          "id": "a_mw9n1hzvk87b4r",
+          "name": "Stav",
+          "type": "select",
+          "listId": "l_muodaufikizrrs",
+          "showInList": true,
+          "highlight": true,
+          "hideEmpty": true
+        },
+        {
+          "id": "a_mw9n1litqn2nwh",
+          "name": "Termín",
+          "type": "date",
+          "showInList": true,
+          "hideEmpty": true
+        },
+        {
+          "id": "a_mw9n1npjp1i24e",
+          "name": "Zodpovědní",
+          "type": "tags",
+          "tagSetId": "ts_mu5t12gqp3tsfl"
+        },
+        {
+          "id": "a_mw9n1poixj6num",
+          "name": "Popis stavu",
+          "type": "textarea",
+          "showInList": true,
+          "copyable": true,
+          "hideEmpty": true
+        },
+        {
+          "id": "a_mw9n1s4b4hn2pe",
+          "name": "Úplné označení úkolu",
+          "type": "composed",
+          "template": "Úkol ((prefix))((č)): ((úkol))",
+          "copyable": true
+        },
+        {
+          "id": "a_mw9n1tzdknq45w",
+          "name": "Stav do zápisu",
+          "type": "composed",
+          "template": "### Úkol ((prefix))((č)): ((úkol))\n\n((stav)), Termín ((termín)), Zodpovědní ((zodpovědní))\n\n((popis stavu))\n",
+          "copyable": true
+        },
+        {
+          "id": "a_mw9n560xjn38zx",
+          "name": "Shrnutí úkolu",
+          "type": "composed",
+          "template": "((stav)) Úkol ((prefix))((č)) ((úkol)): ((popis stavu))",
+          "copyable": true
+        }
+      ],
+      "nazevZe": "a_mw9n1s4b4hn2pe"
+    },
+    {
+      "id": "ty_mu5t12gqvsb7oi",
+      "name": "Informace",
+      "icon": "ℹ️",
+      "attributes": [
+        {
+          "id": "a_mu5t12gqc89iyr",
+          "name": "ze šablony",
+          "type": "yesno"
+        },
+        {
+          "id": "a_mu5t12gq90zzr1",
+          "name": "exportovat do architektury",
+          "type": "yesno"
+        },
+        {
+          "id": "a_mu5t12gqti86n5",
+          "name": "Obsah",
+          "type": "textarea"
+        },
+        {
+          "id": "a_mu5t12gqio53ao",
+          "name": "Aktualizováno",
+          "type": "date"
+        },
+        {
+          "name": "Autor",
+          "type": "tags",
+          "showInList": true,
+          "id": "a_mw9jwo2r45ygfg",
+          "tagSetId": "ts_mu5t12gqp3tsfl"
+        },
+        {
+          "id": "a_mu5t12gqyguqnt",
+          "name": "Autoři",
+          "type": "tags",
+          "tagSetId": "ts_mu5t12gqp3tsfl"
+        }
+      ],
+      "sablonaDetailu": "((autoři)), ((aktualizováno))\n\n((obsah))\n\n\n\n\n"
+    },
+    {
+      "id": "t_mupqzn46t2rsln",
+      "name": "Nástěnka",
+      "icon": "📌",
+      "attributes": [
+        {
+          "id": "a_mupr22sutm1nef",
+          "name": "Popis a poznámky",
+          "type": "textarea",
+          "showInList": false,
+          "hideEmpty": true
+        },
+        {
+          "id": "a_mupr2h27jcp133",
+          "name": "Extra připíchnuté",
+          "type": "relation",
+          "multi": true
+        },
+        {
+          "id": "a_mupr3knkdduuad",
+          "name": "Použití nástěnky",
+          "type": "composed",
+          "template": "1. Do sekce **Extra připíchnuté** si můžete připojit libovolnou entitu v této aplikaci\n2. Na nástěnku si můžete připíchnout i vazbou a to **na nástěnce** z jakékoliv entity"
+        }
+      ],
+      "jsonKey": "dashboard",
+      "sablonaDetailu": "<aside>📌 Tohle je nástěnka sdružující různé věci. Buď rovnou tady lze extra připíchnout do horní části a nebo se dá spojit vazbou sem na nástěnku.</aside>\n\nPopis a poznámky\n\n\n## Připíchnuté\n\n```dkm:relations\ntype: Extra připíchnuté\nitem: ((typ)) ((link))\nempty: ℹ️ Extra nikdo nic nepřipíchnul\n```\n\n```dkm:relations\ntype: na nástěnce\ndirection: in\nsort: název\nstyle: table\ncolumns: Typ, Link, Interní poznámky/Poznámky, Řeší/kdo\n```\n\n```dkm:attributes\nonly: Použití nástěnky\ncollapse: Použití nástěnky\n```"
+    },
+    {
+      "id": "ty_muodaufjv5k3j1",
+      "name": "Zdroj",
+      "icon": "🔺",
+      "attributes": [
+        {
+          "id": "a_muodaufje5vpvm",
+          "name": "Druh",
+          "type": "tags",
+          "tagSetId": "ts_muodaufj6wt1h7"
+        },
+        {
+          "id": "a_muodaufjzec5kq",
+          "name": "Obsah",
+          "type": "textarea"
+        },
+        {
+          "id": "a_muodaufjp940p1",
+          "name": "Odkaz",
+          "type": "url"
+        },
+        {
+          "id": "a_mwjfvuwhskb9o4",
+          "name": "Název zdroje",
+          "type": "text",
+          "required": true,
+          "copyable": true
+        },
+        {
+          "id": "a_mwjfvuwh0amfik",
+          "name": "Popis",
+          "type": "textarea",
+          "copyable": true,
+          "hideEmpty": true,
+          "showInList": true
+        },
+        {
+          "id": "a_mwjfvuwhfo7i8t",
+          "name": "Úplné označení zdroje",
+          "type": "composed",
+          "template": "((druh)) ((název zdroje))",
+          "copyable": true,
+          "hideEmpty": true
+        }
+      ]
+    },
+    {
+      "id": "t_muprmn0nljc5rv",
+      "name": "Prompt",
+      "icon": "🤖",
+      "attributes": [
+        {
+          "id": "a_muprmyeidpkaxa",
+          "name": "Popis",
+          "type": "text",
+          "showInList": true,
+          "hideEmpty": true
+        },
+        {
+          "id": "a_muprn0bqbv7213",
+          "name": "Text promptu",
+          "type": "text",
+          "copyable": true,
+          "highlight": true
+        },
+        {
+          "id": "a_muprn283qdl58k",
+          "name": "Další informace",
+          "type": "textarea",
+          "copyable": true,
+          "hideEmpty": true,
+          "jsonKey": "poznamky_k_pouziti"
+        },
+        {
+          "id": "a_muprn45cz0uh27",
+          "name": "",
+          "type": "textarea",
+          "hideEmpty": true
+        }
+      ]
+    }
+  ],
+  "aspects": [
+    {
+      "id": "asp_mw9nynuiq0tcpm",
+      "name": "V projektu",
+      "attributes": [
+        {
+          "id": "a_mw9nyw49mj66x8",
+          "name": "Projekt",
+          "type": "relation",
+          "targetType": "t_mw9no37nl6cm7b",
+          "multi": true
+        },
+        {
+          "id": "a_mw9nz5a04108tg",
+          "name": "Význam v projektu",
+          "type": "textarea"
+        }
+      ]
+    }
+  ],
+  "relationTypes": [
+    {
+      "id": "rt_mwjgfbp9m4c9a7",
+      "name": "na nástěnce",
+      "inverseName": "nástěnka obsahuje",
+      "scope": "to",
+      "fromTypes": [],
+      "toTypes": [
+        "t_mupqzn46t2rsln"
+      ]
+    }
+  ],
+  "selectLists": [
+    {
+      "id": "l_muodaufikizrrs",
+      "name": "Stavy úkolů",
+      "values": [
+        "Aktivní",
+        "Budoucí",
+        "Nezahájeno",
+        "Přerušeno",
+        "Uzavřeno",
+        "Zrušeno"
+      ]
+    },
+    {
+      "id": "l_mw9mv7ce0hfnmb",
+      "name": "Prefixy úkolů",
+      "values": [
+        "U",
+        "P",
+        "MR"
+      ]
+    }
+  ],
+  "tagSets": [
+    {
+      "id": "ts_mu5t12gqp3tsfl",
+      "name": "Uživatelé",
+      "tags": [
+        "aktualizační robot",
+        "AI",
+        "Michal Rada"
+      ]
+    },
+    {
+      "id": "ts_muodaufj6wt1h7",
+      "name": "Druhy zdrojů",
+      "tags": [
+        "Odkaz",
+        "Dokument",
+        "Předpis",
+        "Nástroj",
+        "Text",
+        "Znalost",
+        "Aplikace"
+      ]
+    },
+    {
+      "id": "ts_muodaufj8acu82",
+      "name": "Druhy práce",
+      "tags": [
+        "Úkol",
+        "Hotovo",
+        "Uzavřeno",
+        "zadání"
+      ]
+    },
+    {
+      "id": "ts_mups4erejqgsfd",
+      "name": "Oblasti",
+      "tags": []
+    }
+  ],
   "savedViews": [],
   "jsonExports": [],
   "entities": []
