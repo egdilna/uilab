@@ -446,5 +446,24 @@
   ],
   "savedViews": [],
   "jsonExports": [],
-  "entities": []
+  "entities": [
+    {
+      "id": "e_mx2zvtx33h417i",
+      "name": "Null",
+      "typeId": "t_mw9no37nl6cm7b",
+      "inInbox": false,
+      "aspects": [],
+      "attributes": {
+        "a_mw9nog7z1yyoxx": "tvorba veřejné knowledgebase uilab",
+        "a_mw9noj97oho06v": "Aktivní",
+        "a_mw9noljcfno7p0": [
+          "Public"
+        ]
+      },
+      "customAttributes": [],
+      "relations": [],
+      "createdAt": "2026-11-30T08:17:11.222Z",
+      "updatedAt": "2026-11-30T08:19:20.008Z"
+    }
+  ]
 }
