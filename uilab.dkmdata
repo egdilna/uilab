@@ -330,11 +330,12 @@
           "type": "textarea",
           "copyable": true,
           "jsonKey": "poznamky_k_pouziti",
-          "highlight": true
+          "highlight": true,
+          "hideEmpty": true
         },
         {
           "id": "a_muprn45cz0uh27",
-          "name": "",
+          "name": "Skupiny promptu",
           "type": "textarea",
           "hideEmpty": true
         }
