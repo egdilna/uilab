@@ -329,7 +329,6 @@
           "name": "Další informace",
           "type": "textarea",
           "copyable": true,
-          "hideEmpty": true,
           "jsonKey": "poznamky_k_pouziti",
           "highlight": true
         },
