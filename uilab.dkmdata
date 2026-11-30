@@ -477,6 +477,28 @@
       "relations": [],
       "createdAt": "2026-11-30T08:17:11.222Z",
       "updatedAt": "2026-11-30T08:19:20.008Z"
+    },
+    {
+      "id": "e_mx31zk8vp10f6k",
+      "name": "Odstraň balast ze záznamu",
+      "typeId": "t_muprmn0nljc5rv",
+      "inInbox": false,
+      "aspects": [],
+      "attributes": {
+        "a_muprn0bqbv7213": "Tohle je přepis schůzky, ale jak se to nahrávalo i mimo samotnou schůzku,tak je tam spousta balastu kolem a nesouvisejících keců. Potřeboval ty kecy kolem odebrat a nechat tam jen věcný obsah jednání a jeho věci. Odstraň všechny smalltalky a vše co nesouvisí s obsahem jednání o čem jsme mluvili.",
+        "a_muprmyeidpkaxa": "Máte nahrávku schůzky, ale kolem na začátku a konci jsou nesouvisející věci, nějaký ten zbytečný smalltalk a neužitečné odboćky od tématu a potřebujete přepis vyčistit a nechat tam jen věcné maso.",
+        "a_muprn45cz0uh27": [
+          "Hodí se pro práci",
+          "Produktivita",
+          "Schůzky",
+          "Záznamy",
+          "Zlepšení kvality"
+        ]
+      },
+      "customAttributes": [],
+      "relations": [],
+      "createdAt": "2026-11-30T09:16:04.543Z",
+      "updatedAt": "2026-11-30T09:19:34.696Z"
     }
   ]
 }
