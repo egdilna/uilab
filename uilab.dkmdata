@@ -87,8 +87,15 @@
           "id": "a_mw9nwqszoxnmss",
           "name": "Popis a další informace",
           "type": "textarea"
+        },
+        {
+          "id": "a_mw9omhvtzorq5n",
+          "name": "Jméno projektu",
+          "type": "composed",
+          "template": "((oblast)) ((projekt))"
         }
-      ]
+      ],
+      "nazevZe": "a_mw9omhvtzorq5n"
     },
     {
       "id": "t_mw9ms9ctb8mc77",
