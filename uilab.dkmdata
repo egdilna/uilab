@@ -81,7 +81,8 @@
           "id": "a_mw9nvl2ai443hu",
           "name": "Důležité v projektu",
           "type": "relation",
-          "multi": true
+          "multi": true,
+          "targetType": "any"
         },
         {
           "id": "a_mw9nwqszoxnmss",
@@ -95,7 +96,56 @@
           "template": "((stav)): ((oblast)) ((projekt))"
         }
       ],
-      "nazevZe": "a_mw9omhvtzorq5n"
+      "nazevZe": "a_mw9omhvtzorq5n",
+      "sablonaDetailu": "**Základní informace o projektu**\n\n```dkm:attributes\nexcept: Důležité v projektu, Popis a další informace, jméno projektu\nstyle: list\nhideempty: yes\nempty: Projekt nemá základní data\n```\n\n```dkm:relations\ntype: Projekt\ndirection: in\ntarget: Úkol\nsort: Stav\nstyle: table\ncolumns: Stav, Link, Popis stavu\nempty: v projektu nejsou žádné úkoly\ncollapse: Úkoly v projektu\n```\n\n```dkm:relations\ntype: Projekty\ndirection: in\nsort: datum\nstyle: rows\nitem: ((název))\nempty: V deníku projektu nic není\ncollapse: Deník projektu\n```"
+    },
+    {
+      "id": "t_mw9oqidm9q3a99",
+      "name": "Deník",
+      "icon": "",
+      "attributes": [
+        {
+          "id": "a_mw9osfdc6lv75u",
+          "name": "Datum",
+          "type": "date"
+        },
+        {
+          "id": "a_mw9osiiq26rmbt",
+          "name": "Typ",
+          "type": "select",
+          "listId": "l_mw9p11uu8r8k96"
+        },
+        {
+          "id": "a_mw9oslgyjskqx5",
+          "name": "Shrnutí",
+          "type": "text",
+          "listId": "l_mw9p11uu8r8k96"
+        },
+        {
+          "id": "a_mw9osp46fsxeei",
+          "name": "Doplňující informace",
+          "type": "textarea"
+        },
+        {
+          "id": "a_mw9ou32udi5jy8",
+          "name": "I",
+          "type": "tags"
+        },
+        {
+          "id": "a_mw9ou69j9d1yot",
+          "name": "Záznam deníku",
+          "type": "composed",
+          "template": "((datum)) ((typ)) ((shrnutí))"
+        },
+        {
+          "id": "a_mw9ouazo97z6d7",
+          "name": "Projekty",
+          "type": "relation",
+          "targetType": "t_mw9no37nl6cm7b",
+          "multi": true
+        }
+      ],
+      "nazevZe": "a_mw9ou69j9d1yot"
     },
     {
       "id": "t_mw9ms9ctb8mc77",
@@ -402,6 +452,19 @@
         "U",
         "P",
         "MR"
+      ]
+    },
+    {
+      "id": "l_mw9p11uu8r8k96",
+      "name": "Typy záznamů deníku",
+      "values": [
+        "Informace",
+        "Poznámka",
+        "Důležité",
+        "Jednání",
+        "Práce",
+        "Komunikace",
+        "Výsledek"
       ]
     }
   ],
