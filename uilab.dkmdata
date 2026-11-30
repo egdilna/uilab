@@ -337,7 +337,8 @@
           "id": "a_muprn45cz0uh27",
           "name": "Skupiny promptu",
           "type": "tags",
-          "hideEmpty": true
+          "hideEmpty": true,
+          "tagSetId": "ts_mx2zrt76shwpwv"
         }
       ]
     }
