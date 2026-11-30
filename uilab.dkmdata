@@ -330,7 +330,8 @@
           "type": "textarea",
           "copyable": true,
           "hideEmpty": true,
-          "jsonKey": "poznamky_k_pouziti"
+          "jsonKey": "poznamky_k_pouziti",
+          "highlight": true
         },
         {
           "id": "a_muprn45cz0uh27",
